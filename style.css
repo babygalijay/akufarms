@@ -1,0 +1,205 @@
+/* General Styles */
+.body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+/* Header Styling */
+header {
+    display: flex; /* Enables side-by-side layout */
+    justify-content: space-between; /* Space between logo & menu */
+    align-items: center; /* Align items vertically */
+    padding: 10px 20px;
+    background-color: #4CAF50; /* Example background */
+    color: white;
+}
+
+/* Logo Styling */
+#logo {
+    width: 120px; /* Adjust the logo size */
+    height: auto; /* Keeps aspect ratio */
+    display: block;
+    margin: 0 auto; /* Centers the logo */
+}
+
+/* If the logo is inside the header */
+header {
+    text-align: center; /* Centers everything in the header */
+    padding: 10px;
+    background-color: #4CAF50; /* Example background color */
+    color: white;
+}
+
+header img {
+    max-width: 150px; /* Prevents logo from being too big */
+    height: auto;
+    margin-bottom: 10px;
+}
+
+/* Navigation Menu */
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+}
+
+nav ul li {
+    margin: 60px;/* Space between menu items */
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    padding: 10px;
+}
+
+nav ul li a:hover {
+    background: white;
+    color: #4CAF50;
+    border-radius: 5px;
+}
+
+/* Styling for the search bar */
+.search-container {
+    position: relative;
+    width: 300px;
+    margin: 20px auto;
+}
+
+.searchbar {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #4CAF50;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.searchresults {
+    list-style: none;
+    padding: 0;
+    margin-top: 5px;
+    background: #fff;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    position: absolute;
+    width: 100%;
+    display: none;
+}
+
+.searchresults li {
+    padding: 8px;
+    cursor: pointer;
+}
+
+.searchresults li:hover {
+    background: #f0f0f0;
+}
+
+
+/* Header */
+.header {
+    background: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Sections */
+.section {
+    padding: 50px;
+    text-align: center;
+}
+
+/* Home Section with Background Image */
+.home {
+    background-image: url("img.jpg");
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 100px 20px;
+}
+
+.button {
+    padding: 10px 20px;
+    background-color: green;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 5px;
+}
+
+button table {
+    width: 100%;
+    border-collapse: collapse;
+    background-image: url('img\bg.jpg'); /* add background image here */
+    background-size: cover;
+    background-position: center;
+}
+
+th, td {
+    padding: 10px;
+    text-align: center;
+    background-color: rgba(255, 255, 255, 0.8); /* Add some transparency to make the text readable */
+    border: 2px solid black;
+}
+
+th {
+    background-color: rgba(0, 0, 0, 0.7); /* Darker background for headers */
+    color: white;
+}
+/* Table */
+    table {
+        width: 100%;
+        border-collapse: collapse;
+    }
+    
+    th, td {
+        border: 2px solid black;
+        padding: 10px;
+        text-align: center;
+    }
+    
+    th {
+        background-color: #4CAF50;
+        color: white;
+    }
+    
+    td[rowspan] {
+        background-color: #f2f2f2; /* Gray background for rowspan */
+    }
+    
+    td[colspan] {
+        background-color: #e6ffe6; /* Light green background for colspan */
+    }
+    
+
+/* Footer */
+.footer {
+    background: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
